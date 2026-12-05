@@ -16,6 +16,12 @@ minimumReleaseAgeExclude:
   - '@nuxt/vite-server@4.7.0'
   - nitropack@2.14.0
   - nuxt@4.7.0
+  - '@volar/language-core@2.4.32'
+  - '@volar/language-service@2.4.32'
+  - '@volar/source-map@2.4.32'
+  - '@volar/typescript@2.4.32'
+  - '@vue/language-core@3.4.0'
+  - vue-tsc@3.4.0
 
 overrides:
   unconfig: 7.3.2
